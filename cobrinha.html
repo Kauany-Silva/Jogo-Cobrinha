@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Jogo da Cobrinha em JS</title>
+ <link rel="stylesheet" href="style.css">
+
+
+ </style>
+</head>
+<body>
+ <h1>Jogo da Cobrinha</h1>
+ <h2>Pontuação: <span id="score">0</span></h2>
+ <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+ <!-- Modal para solicitar nome do jogador -->
+ <div id="modalNome" class="modal">
+ <div class="modal-content">
+ <h2>  Game Over!</h2>
+ <p>Sua pontuação: <strong id="pontuacaoFinal">0</strong></p>
+ <p>Digite seu nome para salvar no ranking:</p>
+ <input type="text" id="nomeJogador" maxlength="50" placeholder="Seu nome"''
+autocomplete="off">''
+ <br>
+ <button onclick="salvarPontuacao()">  Salvar pontuação</button>
+ <button onclick="fecharModalSemSalvar()">❌ Cancelar</button>
+ </div>
+ </div>
+
+ <!-- Container do Ranking -->
+ <div class="ranking-container">
+ <h3> TOP 10 - MAIORES PONTUAÇÕES</h3>
+ <div id="listaRanking">Carregando ranking...</div>
+ <div id="estatisticas" class="stats"></div>
+ </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
